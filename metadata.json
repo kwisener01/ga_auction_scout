@@ -1,0 +1,5 @@
+{
+  "name": "Georgia Auction Scout",
+  "description": "A reliable, real-time dashboard for finding foreclosure and tax deed auctions in Georgia using Gemini Search Grounding and algorithmic resource generation.",
+  "requestFramePermissions": []
+}
